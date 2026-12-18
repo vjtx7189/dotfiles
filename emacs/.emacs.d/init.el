@@ -35,4 +35,6 @@
   (interactive)
   (find-file (make-temp-file "emacs-")))
 
+(load-theme 'modus-vivendi t)
+
 ;;; init.el ends here
